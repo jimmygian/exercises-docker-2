@@ -1,0 +1,11 @@
+services:
+  backend:
+    image: jimmygian/example-backend
+    ports:
+      - 8080:8080
+    environment:
+      - REQUEST_ORIGIN=http://localhost:5001
+  frontend:
+    image: jimmygian/example-frontend
+    ports:
+    - 5001:5001
